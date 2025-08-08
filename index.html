@@ -1,0 +1,203 @@
+<!doctype html>
+
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>عمر حسين سيد منطاوي — محامي | Portfolio 3D</title>
+  <meta name="description" content="موقع العرض الشخصي لمحامي عمر حسين سيد منطاوي — سيرة ذاتية، خبرات، دورات، معرض، وأرقام إنجازات متحركة." />
+  <style>
+    /* Base dark legal theme */
+    :root{--bg:#06070a;--card:#0f1720;--muted:#9aa6b2;--accent:#c41e3a;--glass:rgba(255,255,255,0.03)}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, 'Segoe UI', Tahoma;direction:rtl}
+    body{background:radial-gradient(1200px 600px at 10% 10%, rgba(196,30,58,0.06), transparent), linear-gradient(180deg,#020306 0%, #061219 100%);color:#e6eef6}
+    a{color:var(--accent);text-decoration:none}
+    header{position:relative;height:68vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    #threeCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+    .hero{position:relative;z-index:2;text-align:center;padding:20px}
+    h1{font-size:clamp(28px,6vw,56px);margin:0;color:var(--accent);letter-spacing:2px;text-transform:uppercase}
+    p.lead{opacity:.9;max-width:900px;margin:10px auto 0;font-size:15px;color:#cfd9e6}
+    nav{position:absolute;top:18px;left:20px;display:flex;gap:10px;z-index:3}
+    nav a{background:var(--glass);padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02);color:var(--muted)}
+    main{max-width:1100px;margin:-60px auto 40px;padding:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:18px;margin-bottom:18px;border:1px solid rgba(255,255,255,0.03)}
+    h2{margin-top:0}
+    .two-col{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .img{width:100%;height:220px;object-fit:cover;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .cv{line-height:1.65}
+    .small{font-size:13px;color:var(--muted)}
+    /* counters */
+    .counters{display:flex;gap:12px;flex-wrap:wrap}
+    .counter{flex:1;min-width:160px;background:linear-gradient(180deg, rgba(255,255,255,0.018), rgba(255,255,255,0.008));padding:14px;border-radius:10px;text-align:center}
+    .counter h3{margin:4px 0 0;font-size:26px;color:var(--accent)}
+    .counter p{margin:6px 0 0;color:var(--muted)}
+    /* responsive */
+    @media (max-width:880px){.two-col{grid-template-columns:1fr} .gallery{grid-template-columns:repeat(2,1fr)} }
+    @media (max-width:520px){.gallery{grid-template-columns:1fr} nav{left:8px;gap:6px;padding-right:6px} }
+    /* CTA */
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;border:none}
+    .meta{color:var(--muted);font-size:14px}
+    .print-hidden{display:none}
+  </style>
+</head>
+<body>
+  <header>
+    <canvas id="threeCanvas"></canvas>
+    <div class="hero">
+      <h1>عمر حسين سيد منطاوي</h1>
+      <p class="lead">محامي محترف — متخصص في القانون الدولي، تأسيس الشركات، المنازعات المدنية والتجارية، وقانون الأحوال الشخصية. مزيج من المعرفة القانونية، مهارات الصياغة، والقدرة على تقديم استشارات فعّالة للعملاء.</p>
+      <div style="margin-top:14px">
+        <a href="#cv" class="btn">عرض السيرة الذاتية</a>
+        <a href="#contact" class="btn" style="background:transparent;border:1px solid rgba(255,255,255,0.06);margin-right:8px">تواصل الآن</a>
+      </div>
+    </div>
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#cv">السيرة</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#achieve">الإنجازات</a>
+      <a href="#contact">التواصل</a>
+    </nav>
+  </header>  <main>
+    <!-- CV / Bio -->
+    <section id="cv" class="card">
+      <h2>السيرة الذاتية — عمر حسين سيد منطاوي</h2>
+      <div class="two-col">
+        <div class="cv">
+          <p class="meta">الاسم: <strong>عمر حسين سيد منطاوي</strong> — تاريخ الميلاد: <strong>1 يونيو 1997</strong></p>
+          <p class="meta">العنوان: القاهرة، مصر — الهاتف: <strong>+201026970485</strong> ، <strong>+201113346753</strong></p>
+          <p class="meta">البريد الإلكتروني: <a href="mailto:omar.mantawy@gmail.com">omar.mantawy@gmail.com</a> — لينكدإن: <a href="https://www.linkedin.com/in/omarmantawy" target="_blank">profile</a></p><h3>الهدف الوظيفي</h3>
+      <p>محترف قانوني يقدم دعما ومساعدة استثنائية في مختلف المجالات القانونية. أمتلك أساسًا قويًا في البحث القانوني، وصياغة الوثائق، وتحليل القضايا. أتميز بمهارات تواصل عالية وقدرة على بناء علاقات ثقة مع العملاء. أسعى للحصول على وظيفة تحدية ومجزية كمحترف قانوني في شركة أو منظمة مرموقة، مع الالتزام بالتعلم المستمر والتطوير المهني.</p>
+
+      <h3>المؤهل الدراسي</h3>
+      <ul>
+        <li>طالب تمهيدي دراسات عليا — التخصص: القانون الدولي، جامعة عين شمس.</li>
+        <li>ليسانس حقوق — دفعة 2020، كلية الحقوق، جامعة حلوان — التقدير: جيد.</li>
+      </ul>
+
+      <h3>الخبرة العملية</h3>
+      <p>محامي حر — يوليو 2020 حتى الآن. أمارس المرافعات والتقاضي أمام المحاكم المدنية والتجارية والاقتصادية، وأتعامل مع الشهر العقاري، وصياغة العقود، وتأسيس الشركات. أقدّم استشارات متخصصة في الأحوال الشخصية والمواضيع التجارية، وأسعى لتقديم حلول عملية وقابلة للتنفيذ لعملائي.</p>
+
+      <h3>الدورات التدريبية</h3>
+      <ul>
+        <li>المشاركة في مشروع "1000 قائد قانوني" التابع لمؤسسة القادة.</li>
+        <li>دورة تدريبية: "تنمية المهارات الإدارية والقيادية" - مجلس الشباب المصري (نوفمبر 2020).</li>
+        <li>دورة: "اللغة وفنون الإلقاء" - مجلس الشباب المصري.</li>
+        <li>دورات: التسويق والمبيعات، والموارد البشرية - أكاديمية ستار كمبيوتر سنتر.</li>
+        <li>دورات وفعاليات حول الجرائم الإلكترونية والمعلوماتية - نقابة المحامين / نقابة محامين شمال الجيزة.</li>
+        <li>دورة: "محكمة الأسرة" - كلية الحقوق جامعة حلوان (نوفمبر 2017).</li>
+      </ul>
+
+      <h3>مهارات</h3>
+      <p>صياغة عقود — بحث قانوني — تمثيل أمام المحاكم — تأسيس شركات — مراسلات قانونية — مهارات تواصل وعرض قوية.</p>
+
+      <div style="margin-top:10px">
+        <button class="btn" onclick="window.print()">طباعة السيرة الذاتية</button>
+        <a class="btn" href="#contact" style="background:transparent;border:1px solid rgba(255,255,255,0.06);margin-right:8px">أطلب استشارة</a>
+      </div>
+    </div>
+
+    <aside style="min-width:260px">
+      <img class="img" src="https://i.postimg.cc/N5grfbjM/DSCN4186.jpg" alt="omar1">
+      <div style="height:12px"></div>
+      <img class="img" src="https://i.postimg.cc/m1419y3m/DSCN4187.jpg" alt="omar2">
+    </aside>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="card">
+  <h2>المعرض — صور ومحاكم</h2>
+  <p class="small">صور شخصية ومحاضرات ودورات. تتضمن أيضًا صور مرجعية لبيئة المحاماة لتعزيز الطابع المهني للموقع.</p>
+  <div class="gallery" style="margin-top:12px">
+    <img class="img" src="https://i.postimg.cc/NL8HcZYS/DSCN4190.jpg" alt="omar3">
+    <img class="img" src="https://i.postimg.cc/NyWHscKq/DSCN4207.jpg" alt="omar4">
+    <img class="img" src="https://i.postimg.cc/8fbJmftN/DSCN4210.jpg" alt="omar5">
+    <img class="img" src="https://i.postimg.cc/xcRMKh4M/DSCN4212.jpg" alt="omar6">
+    <!-- صور محامين ومحاكم من النت كخلفية احترافية -->
+    <img class="img" src="https://images.unsplash.com/photo-1565372911193-8d3f8e8f4b9d?auto=format&fit=crop&w=1200&q=80" alt="courtroom">
+    <img class="img" src="https://images.unsplash.com/photo-1520975913334-9d0a3b1f6f1b?auto=format&fit=crop&w=1200&q=80" alt="lawyer-desk">
+  </div>
+</section>
+
+<!-- Achievements / Counters -->
+<section id="achieve" class="card">
+  <h2>الإنجازات — </h2>
+  <p class="small">إحصائيات مهنية توضح نشاط المكتب — الأرقام قابلة للتخصيص ويمكنك تزويدي بالأرقام الحقيقية إن رغبت.</p>
+  <div class="counters" style="margin-top:12px">
+    <div class="counter">
+      <div class="count" data-target="1000">0</div>
+      <p>قضية</p>
+    </div>
+    <div class="counter">
+      <div class="count" data-target="520">0</div>
+      <p>استشارة</p>
+    </div>
+    <div class="counter">
+      <div class="count" data-target="340">0</div>
+      <p>عميل دائم</p>
+    </div>
+    <div class="counter">
+      <div class="count" data-target="780">0</div>
+      <p>حكم ناجح</p>
+    </div>
+    <div class="counter">
+      <div class="count" data-target="6">0</div>
+      <p>سنوات خبرة</p>
+    </div>
+  </div>
+</section>
+
+<!-- English paragraph -->
+<section class="card">
+  <h2>Professional Summary (English)</h2>
+  <p>
+    Omar Hussein Mantawy is a dedicated legal professional specializing in international law, corporate formation, and civil and commercial litigation. With hands-on experience representing clients before various courts, he combines meticulous legal research, strong drafting skills, and a client-centered approach to provide pragmatic and effective legal solutions. Omar is committed to continuous professional development and seeks challenging opportunities where he can contribute to a reputable firm's success while expanding his expertise in cross-border legal matters.
+  </p>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="card">
+  <h2>تواصل</h2>
+  <p class="small">للحجز أو طلب استشارة يمكن ملء النموذج أو التواصل عبر البريد أو الهاتف.</p>
+  <form onsubmit="event.preventDefault();alert('شكراً! سيتم التواصل معك — هذا نموذج تجريبي')">
+    <label>الاسم</label><br>
+    <input required style="width:100%;padding:10px;margin:6px 0;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit">
+    <label>البريد / الهاتف</label><br>
+    <input required style="width:100%;padding:10px;margin:6px 0;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit">
+    <label>الرسالة / تفاصيل القضية</label><br>
+    <textarea required style="width:100%;padding:10px;margin:6px 0;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit;height:120px"></textarea>
+    <button class="btn">أرسل الطلب</button>
+  </form>
+</section>
+
+  </main>  <footer style="text-align:center;padding:26px;color:#94a0aa">© Omar Mantawy — Professional Attorney • Designed by Lime Glitch</footer>  <script>
+    // Simple animated 3D-like background using canvas gradients and floating books (lightweight, no external libs)
+    const canvas = document.getElementById('threeCanvas');
+    const ctx = canvas.getContext('2d');
+    function resize(){canvas.width=innerWidth;canvas.height=innerHeight*0.68}
+    addEventListener('resize',resize);resize();
+    const items = Array.from({length:36}).map(()=>({x:Math.random()*canvas.width,y:Math.random()*canvas.height,r:6+Math.random()*28,vx:(Math.random()-.5)/2,vy:(Math.random()-.5)/2,a:Math.random()*0.6}));
+    function draw(){ctx.clearRect(0,0,canvas.width,canvas.height);
+      // subtle vignette
+      const g = ctx.createLinearGradient(0,0,canvas.width,canvas.height);
+      g.addColorStop(0,'rgba(4,6,8,0.25)');g.addColorStop(1,'rgba(2,3,4,0.6)');
+      ctx.fillStyle=g;ctx.fillRect(0,0,canvas.width,canvas.height);
+      for(const it of items){it.x+=it.vx; it.y+=it.vy; if(it.x<-100) it.x=canvas.width+100; if(it.x>canvas.width+100) it.x=-100; if(it.y<-100) it.y=canvas.height+100; if(it.y>canvas.height+100) it.y=-100;
+        const r=it.r; ctx.beginPath(); const rad = ctx.createRadialGradient(it.x,it.y,r*0.1,it.x,it.y,r);
+        rad.addColorStop(0,'rgba(196,30,58,'+it.a+')'); rad.addColorStop(1,'rgba(6,150,120,0)'); ctx.fillStyle=rad; ctx.arc(it.x,it.y,r,0,Math.PI*2); ctx.fill(); }
+      requestAnimationFrame(draw);
+    }
+    draw();
+
+    // Counters animation
+    function animateCounters(){const els=document.querySelectorAll('.count'); els.forEach(el=>{const target=parseInt(el.getAttribute('data-target'),10)||0; let current=0; const step = Math.max(1, Math.floor(target/120)); const id = setInterval(()=>{current+=step; if(current>=target){el.textContent=target; clearInterval(id)} else el.textContent=current; },12)})}
+    // start when visible
+    const obs = new IntersectionObserver(entries=>{entries.forEach(e=>{ if(e.isIntersecting){animateCounters(); obs.disconnect()} })},{threshold:0.3});
+    obs.observe(document.getElementById('achieve'));
+
+    // Lightbox for gallery (basic)
+    document.querySelectorAll('.gallery img').forEach(img=>{img.style.cursor='pointer'; img.addEventListener('click',()=>{const w=window.open(''); w.document.write('<title>عرض الصورة</title><style>body{margin:0;background:#000;display:flex;align-items:center;justify-content:center;height:100vh}img{max-width:95vw;max-height:95vh;}</style><img src="'+img.src+'">');})});  </script>
+</body>
+</html>
